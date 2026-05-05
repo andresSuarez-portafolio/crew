@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@800;900&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-primary-fixed-variant": "#930100", "on-error": "#690005", "secondary-container": "#274b58", "inverse-on-surface": "#2f3131", "surface-bright": "#38393a", "inverse-primary": "#c00100", outline: "#b18780", "on-primary": "#690100", "surface-container-high": "#282a2b", "inverse-surface": "#e2e2e2", "on-tertiary-container": "#142d35", "tertiary-fixed-dim": "#b1cbd5", "on-background": "#e2e2e2", primary: "#ffb4a8", "on-secondary-fixed-variant": "#274b58", "surface-container-lowest": "#0c0f0f", "secondary-fixed-dim": "#a7ccdb", "on-secondary-container": "#96bbc9", "primary-fixed": "#ffdad4", tertiary: "#b1cbd5", "surface-dim": "#121414", "surface-tint": "#ffb4a8", "tertiary-container": "#7c959e", "surface-container": "#1e2020", "on-primary-fixed": "#410000", "secondary-fixed": "#c3e8f8", secondary: "#a7ccdb", "primary-container": "#ff5540", "on-primary-container": "#5c0000", "on-surface": "#e2e2e2", "tertiary-fixed": "#cde7f1", surface: "#121414", background: "#121414", "surface-variant": "#333535", "on-secondary-fixed": "#001f28", "primary-fixed-dim": "#ffb4a8", error: "#ffb4ab", "on-secondary": "#0c3541", "surface-container-low": "#1a1c1c", "error-container": "#93000a", "surface-container-highest": "#333535", "on-tertiary": "#1b343c", "on-tertiary-fixed": "#041f26", "on-tertiary-fixed-variant": "#324a53", "on-surface-variant": "#ebbbb4", "outline-variant": "#603e39", "on-error-container": "#ffdad6", "brand-red": "#FF0000"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {gutter: "16px", "stack-md": "24px", margin: "24px", unit: "4px", "stack-lg": "48px", "stack-sm": "8px", "margin-page": "32px"}, fontFamily: {"body-lg": ["Inter"], "headline-xl": ["Epilogue"], "label-bold": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Epilogue"], "headline-md": ["Epilogue"], "label-mono": ["Inter"]}, fontSize: {"body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], "headline-xl": ["72px", {lineHeight: "1.0", letterSpacing: "-0.04em", fontWeight: "900"}], "label-bold": ["14px", {lineHeight: "1.0", letterSpacing: "0.1em", fontWeight: "700"}], "body-md": ["16px", {lineHeight: "1.5", fontWeight: "400"}], "label-sm": ["12px", {lineHeight: "1.0", fontWeight: "500"}], "headline-lg": ["40px", {lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800"}], "headline-md": ["24px", {lineHeight: "1.2", fontWeight: "700"}], "label-mono": ["12px", {lineHeight: "1.0", letterSpacing: "0.1em", fontWeight: "500"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hard-shadow:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 4px 4px 0px 0px #FF0000;
+        }
+        .product-card:hover .primary-img { opacity: 0; }
+        .product-card:hover .hover-img { opacity: 1; }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #121414; }
+        ::-webkit-scrollbar-thumb { background: #FF0000; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-brand-red selection:text-white">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-background border-b border-surface-variant px-margin-page py-6 flex justify-between items-center">
+<div class="font-headline-lg text-headline-lg font-black tracking-tighter text-on-background">CREW</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-brand-red font-bold border-b-2 border-brand-red pb-2 font-label-mono text-label-mono" href="#">Drops</a>
+<a class="text-on-background font-medium hover:text-brand-red transition-colors duration-150 font-label-mono text-label-mono" href="#">Essentials</a>
+<a class="text-on-background font-medium hover:text-brand-red transition-colors duration-150 font-label-mono text-label-mono" href="#">Accessories</a>
+<a class="text-on-background font-medium hover:text-brand-red transition-colors duration-150 font-label-mono text-label-mono" href="#">The Crew</a>
+</nav>
+<div class="flex items-center gap-6">
+<div class="relative hidden sm:block">
+<input class="bg-transparent border-b border-surface-variant font-label-mono text-label-mono focus:border-brand-red focus:ring-0 px-2 py-1 placeholder:text-on-surface-variant/50" placeholder="SEARCH_SYSTEM_V.1" type="text"/>
+</div>
+<div class="flex gap-4">
+<button class="hover:text-brand-red transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<button class="hover:text-brand-red transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="px-margin-page pt-24 pb-16 border-b border-surface-variant bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8">
+<div>
+<span class="font-label-mono text-label-mono text-brand-red block mb-4">[ CATEGORY: NEW_DROPS ]</span>
+<h1 class="font-headline-xl text-headline-xl uppercase text-on-surface">NEW DROPS</h1>
+</div>
+<div class="max-w-md text-right border-l border-brand-red pl-6 hidden lg:block">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    High-performance gear engineered for the urban underground. Technical precision meets aggressive street aesthetics. Limited quantities available.
+                </p>
+</div>
+</div>
+</section>
+<!-- Product Grid & Filters -->
+<div class="grid grid-cols-12 w-full">
+<!-- Sidebar Filters -->
+<aside class="col-span-12 lg:col-span-3 border-r border-surface-variant p-margin-page bg-surface-container-low sticky top-24 h-fit lg:h-[calc(100vh-84px)] overflow-y-auto">
+<div class="space-y-12">
+<!-- Size Filter -->
+<div class="space-y-4">
+<h3 class="font-label-mono text-label-mono uppercase flex items-center gap-2 text-on-surface">
+<span class="w-2 h-2 bg-brand-red"></span> SIZE_SELECT
+                    </h3>
+<div class="grid grid-cols-3 gap-1 bg-surface-variant border border-surface-variant rounded overflow-hidden">
+<button class="bg-surface p-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white transition-colors">XS</button>
+<button class="bg-brand-red text-white p-3 font-label-mono text-label-mono">S</button>
+<button class="bg-surface p-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white transition-colors">M</button>
+<button class="bg-surface p-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white transition-colors">L</button>
+<button class="bg-surface p-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white transition-colors">XL</button>
+<button class="bg-surface p-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white transition-colors">XXL</button>
+</div>
+</div>
+<!-- Color Filter -->
+<div class="space-y-4">
+<h3 class="font-label-mono text-label-mono uppercase flex items-center gap-2 text-on-surface">
+<span class="w-2 h-2 bg-brand-red"></span> COLOR_WAY
+                    </h3>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 bg-transparent border border-surface-variant text-brand-red focus:ring-0 rounded-sm" type="checkbox"/>
+<span class="font-label-mono text-label-mono uppercase group-hover:text-brand-red">Stark White</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-4 h-4 bg-transparent border border-surface-variant text-brand-red focus:ring-0 rounded-sm" type="checkbox"/>
+<span class="font-label-mono text-label-mono uppercase group-hover:text-brand-red">Obsidian Black</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 bg-transparent border border-surface-variant text-brand-red focus:ring-0 rounded-sm" type="checkbox"/>
+<span class="font-label-mono text-label-mono uppercase group-hover:text-brand-red text-brand-red">Electric Red</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 bg-transparent border border-surface-variant text-brand-red focus:ring-0 rounded-sm" type="checkbox"/>
+<span class="font-label-mono text-label-mono uppercase group-hover:text-brand-red">Steel Grey</span>
+</label>
+</div>
+</div>
+<!-- Price Filter -->
+<div class="space-y-4">
+<h3 class="font-label-mono text-label-mono uppercase flex items-center gap-2 text-on-surface">
+<span class="w-2 h-2 bg-brand-red"></span> PRICE_RANGE
+                    </h3>
+<div class="px-2">
+<input class="w-full h-1 bg-surface-variant appearance-none cursor-pointer accent-brand-red" type="range"/>
+<div class="flex justify-between mt-2 font-label-mono text-[10px]">
+<span>$0.00</span>
+<span>$1,000.00</span>
+</div>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full bg-brand-red text-white py-4 font-label-mono text-label-mono font-bold border border-brand-red uppercase hard-shadow transition-all rounded">
+                    Apply_Filters
+                </button>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="col-span-12 lg:col-span-9 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+<!-- Card 1 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="Technical streetwear jacket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeE7VastjasZ5Q7y2A_-sfn64L-yYY9g3vyHZtJDPsvz5gO8M2Wz6LBsvoNbGmjzPoSJqJtD_zgm_rsFzNz4jsHUCktPp294HibHbrOfNfcFBYYlQz4DHsHTFrM6Dbzd2y3K2Sj8AnCmIhYo_HgjOmJXWhr2aekAve9E2TuCMuIAe8Vt6ZnWjZ6mK1tKRGL8HEzmrGb87JBy7QhI_huGkbSospE3sGKsbVmbf68ICVpmY6RuQL1HHNi8yG1RrYBKTZkMLF3pWgN4mO"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 grayscale" data-alt="Model in technical jacket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLjImS6yeqlw2vMYVaVHyuQfmKP8rGNOGJyb91QJnjjFBXVZEFU9rB5AKAiL2o6MVylb3YDIFmo5tSIn7LADIk1bfN6FbRtEOkxNNyV-eyaeHjy6uBjATJKVJMImXInS3juq6lSyFrNrXEX_TLFJH2emAobDlnOWrpnHzeLpz4pcd7Wj539GyXblox_vyDoW6_2fR_8UXzg208a08ofCSwzwit_bm4jXfN6zfj8ypCYx7o9N55ciNloUY6Z50gI4gDWz8oePbwHq54"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-brand-red text-white px-2 py-1 font-label-mono text-label-mono rounded-sm">[V_01]</span>
+<span class="bg-on-background text-background px-2 py-1 font-label-mono text-label-mono rounded-sm">[LIMITED]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">NYX_SHELL_JACKET</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-brand-red">$420.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Triple-layer membrane. Waterproof zippers. Internal harness system for modular carrying.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white hover:border-brand-red transition-all uppercase rounded">
+                            Quick_Add+
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="Technical cargo pants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQuozlm_5fZhJiB8ciF4bop5pIIa2FhWWoME-C5wZIcO8aba1EYMKRt7OwYV7HXKQ5nYH7uJlSDWQIkGNfH7WWfVHpiTxMXG7BNgci0F121cCeY-ptfznFiQeNIWJe6aU4mTlfuQwpwB4uYQlu1kH7JLeHFyEmW_xp6ohfn7-6AeB15icrI-4da_T6Qlo4ebn9pKUgIgkYVdupBIGhIUYHafk6OTeRXMg_HfGKYxManaJRzaSMbJJBjw0zjyRWKHg4DePocdJA0_KS"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300" data-alt="Action shot of cargo pants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-2goaKWKUdlm75px7mvjCoFWXuOfpEKAmda2IpKsaiagookmUqBVm7gR1j5z4pncgWgQG7LmJMIqnlkd76dwYyE0yxf08PBojRW08JlMK-AfV1qXVTTlq-E-Cuk26vKIKxoQ1YebZnZ09GNIPIpw-OWPBYPLrQdgoABWpTXm3_UPxXFmG1gOV0vP4bdI_8Ycn3jIDP0wboVAJUx37nuo2x7I0u1fe0vwZQWo65PtJu8WJxjQDsr0FEnRti_yn7j2_0WZ2N4gWFJgS"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-on-background text-background px-2 py-1 font-label-mono text-label-mono rounded-sm">[STOCK_LOW]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">CARGO_SYS_02</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-brand-red">$285.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Reinforced knee panels. 8-pocket configuration. High-tenacity nylon construction.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white hover:border-brand-red transition-all uppercase rounded">
+                            Quick_Add+
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="Washed coal hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY2hXRts05bu-nSImxf8R7XfOrdmfOUpRUDqjT5TEFgtoaeBzo7J9EuExgfM2zqJqBLffdg7RY0IzZzhWs1y5h42-UIAGpkg174dgqa1QVdCRjybo03UldtIYLTfuPDFiQKHOGR2R9npTYpV-D-JjOjwmnwaDq47u5CcItNrGgx2U-16wWZs7jnyLNG0Qj5g5-rVOKWiunim1REmLwnBZXT-V21XvJVwSrt6tPrO_CjBkXhWWFUCysnL6v2SwKyBMEh_G1KLXVZEgO"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300" data-alt="Model in hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmkLkUK7t0jvEV3t7N-Wvpg4eFM0Ts-48ksOPnQcDV1H7nvdcV-OvKWJ_Hnx6Ev89u6Urx5k_GbQfoL2-L4XLBsGD49u0FXsDPhstH5y8_ghJ1RL0mpTGXVkV7qlvfUV8Qsh-FR28F3ymmL65NC637sKim0Ue2fSS9jALyjQN1JNfKJiVFEKzquR2b7or76RXjCXfMm6XLmq347PmEK8f6_R9mxULmtpE_KhdwfCchM6JJXJvAsyxJFMae3qKzhr5g-djS_5AKfzv8"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-brand-red text-white px-2 py-1 font-label-mono text-label-mono rounded-sm">[HOT]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">BUNKER_HOODIE_V1</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-brand-red">$195.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">600 GSM heavy-weight cotton. Boxy fit. Signature clan-member back print.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white hover:border-brand-red transition-all uppercase rounded">
+                            Quick_Add+
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="Technical footwear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4K-yIjJKPShVCYySCn4WaM3HY96I-8_TJxFg9Jc0EzHC8DFsY-vSeiFYyAS4qntfj_Sysmi5bvbYrKvJTbIKkxK8YdahpVkoEMyEi6DGVhZwuC2BDBK27oHLcdlAalrgThFn01-81z1gebZ6MP2FdTuleuCw8eNvjeLrf6Aw1BkzLt06Tq485tqboeBlBJWgj-4VtkzG8oGbEP9O8G5IbF6Qdr68414HieG6tjvFnCRx7GVKf3hoh2gi2SS2TROeUrU46NYqHcBUR"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300" data-alt="Action shot of footwear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdrCeJIGPbmVaaB3ibEC-u6RQrhoaAe5731Jv_DhG5aQeLxwut4D9etCWilk1uG4HNfphVMV_NcD8GK2iGnXNkvsLCBSTzKEaUSZctk4ReRLS0IdfF8pXEAtah5BggzZ2yhrSOrxeZlGy6XpxkodqGzuA_wRs9tR7LkNlqg0ZXpbZvrIaLS0D2hjmIRK-o3YLdNrRdvo_c3rzqsW7bWNUSQNNdfDux_XYTxazOEJWdHQhF-CO62xUZ-dVq78ERhjtqY5hJ52dxsOJq"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-brand-red text-white px-2 py-1 font-label-mono text-label-mono rounded-sm">[SOLD_OUT]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">STRIDE_MK_IV</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-on-surface-variant/50">$310.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Vibram® outsole. Quick-lace system. Reflective technical detailing throughout.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono text-on-surface-variant/30 uppercase cursor-not-allowed rounded" disabled="">
+                            OUT_OF_ORDER
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="Technical crossbody bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdCJavUGBwZ90osa4v5k-UJcpgK1GgfLNCBljRa44C1THeDuqewUQ3c9R6bsWWk5sLyeVY9-cc_I0c6rLKOr7oWJ4Z9Tl1Hobl250wVpJqs9lIB9VO3YEnlezFrMMAnWhyMsy0m7tTBI8KZ5QtSktuw29MuPAvGwGRFpipVc6pJwouVDrt4oNT1lJa9LBLvkfKx4vhiZ__fxzcPM4EDj82KSRvdSld_a1QnAKlQJCTVdO0-ZGXkkVIocdrGMJxon9ODtZ8cmWDcvgm"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300" data-alt="Lifestyle shot of bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRl4BgfSyF8zk05lewnrJE80X-AZU_mv6WIl4C5gf85Eu92VZzbgM87tKV1BKmfQwJwgve9_PirftBIf9tcyfDqFfQ6eV3R9W1CmvD0YDc3JdpoZyTGZWGOCbQoCFj-giC74cNpomNoed_icitWEDzJqHWyaVZuYNkgfN-fWH9Plh-uK_VKhw3ByM41A4ewiNHDzbBV0ASe_qU1ji24_D_oYbHn2dsGIn_vZP7v2c2MjEt9gl2_sa_fvN6PUVgcrCxFcgokbA5z2ql"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-on-background text-background px-2 py-1 font-label-mono text-label-mono rounded-sm">[ESSENTIAL]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">CELL_UNIT_SLING</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-brand-red">$145.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Ballistic nylon. Fidlock® magnetic buckle. Interior tech-organization pockets.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white hover:border-brand-red transition-all uppercase rounded">
+                            Quick_Add+
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="product-card group border-b border-r border-surface-variant flex flex-col">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-high border-b border-surface-variant">
+<img class="primary-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300" data-alt="White technical t-shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn6bbBBsLmhpzrx8YcPdb7RowtKrLVlXA2VKYV9rDWdOvcLvIhSDqY5LqmcHprhyvezL1-z43D9GYfVOyOh75jbb6N8TYb1ee7zmjKzaSDsc47slFpnbpZ8sVNDhT7E85laPJysDdpVopJ12rZaXW2xoCQeOjSktG3rZMLdxd1y2Utlw6Pgl8clbW7x3nuq5CKrE5bNE5ZC6-UtQ8ytLza4cy_U_VwrdwN-pbG_fl7yvrG8_gbG-4EAAewjrGfrQJvlz5sK6Ukj3s1"/>
+<img class="hover-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300" data-alt="Model in white t-shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr6NS2U0mkBLyTCsqMoJ6p7o9gvPsm6BAXasTZ0z00cjeBZ1T1XPeZznQgPqVbvzYvopg6cuHaGQ5mdUVBfqZUv2aQJU-LpAwV5nqXtiXYvr7Vr3jqq6VEo7u1ZHKfNEAWYjUK5d9iBdFq7a6yXMHUmiQUbVqBt0wq9ZmPWGRHC0qZR2Tfzwtv508xUDGm083K4NaywI5DEEDT7jSqcoXwKLWev_nL4G079oIZlC435lRH8Iiov1WY4HTcy4QG6ScEauuKR-KNE2tw"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-brand-red text-white px-2 py-1 font-label-mono text-label-mono rounded-sm">[NEW]</span>
+</div>
+</div>
+<div class="p-6 space-y-2 bg-background flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-[24px] uppercase tracking-tighter text-on-surface">BASE_LAYER_STARK</h4>
+<span class="font-label-mono text-headline-md text-[20px] text-brand-red">$85.00</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Pima cotton blend. Laser-cut ventilation. Bonded seams for zero-chaff comfort.</p>
+<div class="pt-4">
+<button class="w-full border border-surface-variant py-3 font-label-mono text-label-mono hover:bg-brand-red hover:text-white hover:border-brand-red transition-all uppercase rounded">
+                            Quick_Add+
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination Section -->
+<section class="py-16 border-b border-surface-variant px-margin-page bg-surface-container-low">
+<div class="flex justify-between items-center">
+<button class="flex items-center gap-2 group font-label-mono text-label-mono uppercase text-on-surface hover:text-brand-red transition-colors">
+<span class="material-symbols-outlined group-hover:-translate-x-2 transition-transform">arrow_back</span>
+                Prev_Page
+            </button>
+<div class="flex gap-4">
+<span class="bg-brand-red text-white w-10 h-10 flex items-center justify-center font-label-mono text-label-mono border border-brand-red rounded-sm">01</span>
+<span class="hover:bg-brand-red hover:text-white w-10 h-10 flex items-center justify-center font-label-mono text-label-mono border border-surface-variant cursor-pointer transition-colors rounded-sm">02</span>
+<span class="hover:bg-brand-red hover:text-white w-10 h-10 flex items-center justify-center font-label-mono text-label-mono border border-surface-variant cursor-pointer transition-colors rounded-sm">03</span>
+</div>
+<button class="flex items-center gap-2 group font-label-mono text-label-mono uppercase text-on-surface hover:text-brand-red transition-colors">
+                Next_Page
+                <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-surface-variant px-margin-page py-16 grid grid-cols-12 gap-gutter w-full">
+<div class="col-span-12 lg:col-span-4 space-y-6 border-b border-surface-variant lg:border-b-0 lg:border-r pb-8 lg:pb-0 lg:pr-8">
+<div class="font-headline-md text-headline-md font-black text-on-background uppercase">CREW_SYSTEMS</div>
+<p class="font-body-md text-on-surface-variant max-w-xs">
+            The digital concrete bunker for premium streetwear and industrial performance gear. Join the clan for exclusive access to upcoming drops.
+        </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-surface-variant text-on-surface flex items-center justify-center hover:bg-brand-red hover:text-white transition-colors rounded" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+<a class="w-10 h-10 bg-surface-variant text-on-surface flex items-center justify-center hover:bg-brand-red hover:text-white transition-colors rounded" href="#">
+<span class="material-symbols-outlined">data_object</span>
+</a>
+<a class="w-10 h-10 bg-surface-variant text-on-surface flex items-center justify-center hover:bg-brand-red hover:text-white transition-colors rounded" href="#">
+<span class="material-symbols-outlined">hub</span>
+</a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-4 grid grid-cols-2 p-8 gap-8 border-b border-surface-variant md:border-b-0 md:border-r">
+<div class="space-y-4">
+<h5 class="font-label-mono text-label-mono uppercase text-brand-red underline decoration-2 underline-offset-4">Operations</h5>
+<ul class="space-y-2 font-label-mono text-label-mono">
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Wholesale</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-mono text-label-mono uppercase text-brand-red underline decoration-2 underline-offset-4">Intelligence</h5>
+<ul class="space-y-2 font-label-mono text-label-mono">
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Archive</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Laboratory</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Sizing Guide</a></li>
+<li><a class="text-on-surface-variant hover:text-brand-red transition-colors" href="#">Membership</a></li>
+</ul>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-4 p-8 flex flex-col justify-between space-y-8">
+<div class="space-y-4">
+<h5 class="font-label-mono text-label-mono uppercase text-on-surface">Join_the_Network</h5>
+<div class="flex">
+<input class="flex-grow bg-surface border border-r-0 border-surface-variant px-4 py-2 font-label-mono focus:ring-0 focus:border-brand-red rounded-l" placeholder="EMAIL_ADDR" type="email"/>
+<button class="bg-brand-red text-white px-6 py-2 font-label-mono text-label-mono uppercase hover:brightness-110 transition-all rounded-r">Submit</button>
+</div>
+</div>
+<div class="font-label-mono text-[10px] text-on-surface-variant tracking-widest uppercase">
+            ©2024 CREW_SYSTEMS.V1 // ALL RIGHTS RESERVED
+        </div>
+</div>
+</footer>
+</body></html>
